@@ -1,0 +1,282 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #050505;
+    color: white;
+    font-family: Georgia, serif;
+    padding: 40px 55px;
+}
+
+.main{
+    width: 100%;
+}
+
+
+.title{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.title h1{
+    font-size: 82px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.design{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.line{
+    width: 120px;
+    height: 2px;
+    background: orange;
+}
+
+.diamond{
+    width: 14px;
+    height: 14px;
+    background: orange;
+    transform: rotate(45deg);
+}
+
+
+/* ================= CARDS ================= */
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 290px;
+    background: #111;
+    border-radius: 28px;
+    padding: 28px;
+    text-align: center;
+    position: relative;
+    border: 1px solid #1f1f1f;
+    transition: 0.4s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    border-color: orange;
+    
+}
+
+.active{
+    border: 1px solid orange;
+    box-shadow: 0 0 25px rgba(255,140,0,0.3);
+}
+
+.tag{
+    position: absolute;
+    top: 22px;
+    left: 22px;
+    color: orange;
+    border: 1px solid orange;
+    padding: 7px 15px;
+    border-radius: 30px;
+    font-size: 14px;
+}
+
+.card img{
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+}
+
+.card h2{
+    font-size: 28px;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+
+.card p{
+    color: #a0a0a0;
+    font-size: 18px;
+}
+
+.small-line{
+    width: 60px;
+    height: 2px;
+    background: orange;
+    margin: 22px auto;
+}
+
+.card h3{
+    color: orange;
+    font-size: 42px;
+}
+
+
+
+
+.chef-section{
+    background: #0a0a0a;
+    border-radius: 28px;
+    border: 1px solid #1d1d1d;
+
+    padding: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: relative;
+    overflow: hidden;
+
+    gap: 50px;
+}
+
+.food-image img{
+    width: 330px;
+}
+
+.chef-content{
+    flex: 1;
+}
+
+.chef-content h5{
+    color: orange;
+    letter-spacing: 5px;
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+
+.chef-content h1{
+    font-size: 64px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.first{
+    margin-bottom: 18px;
+}
+
+.chef-content p{
+    color: #9d9d9d;
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 760px;
+}
+
+button{
+    margin-top: 35px;
+
+    background: transparent;
+    color: orange;
+
+    border: 2px solid orange;
+
+    padding: 18px 36px;
+
+    border-radius: 40px;
+
+    font-size: 20px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover{
+    background: orange;
+    color: black;
+}
+
+.leaf{
+    width: 260px;
+    height: 260px;
+
+    border: 1px solid rgba(255,140,0,0.2);
+
+    position: absolute;
+    right: -60px;
+    bottom: -60px;
+
+    border-radius: 50%;
+}
+
+
+
+
+.footer{
+    margin-top: 35px;
+
+    border-top: 1px solid rgba(255,140,0,0.3);
+
+    padding-top: 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.left-footer{
+    color: #a0a0a0;
+    font-size: 20px;
+}
+
+.center-footer{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.center-footer a{
+    text-decoration: none;
+    color: #d0d0d0;
+    font-size: 20px;
+  
+}
+.center-footer a:hover{
+    color: white;
+    text-shadow: 0 0 10px orange;
+}
+.center-footer span{
+    color: orange;
+}
+
+.right-footer{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.right-footer :hover{
+    color: rgb(60, 144, 21);
+    text-shadow: 0 0 10px rgb(191, 186, 177);
+}
+.right-footer p{
+    color: #d0d0d0;
+    font-size: 20px;
+}
+
+.social{
+    width: 42px;
+    height: 42px;
+
+    border: 1px solid orange;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: orange;
+    cursor: pointer;
+}
